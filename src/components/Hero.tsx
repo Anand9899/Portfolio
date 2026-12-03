@@ -87,10 +87,8 @@ function Hero() {
 
             {/* Direct Resume Download Link */}
             <a
-              href={`${import.meta.env.BASE_URL}Anand%20Kumar%20Mishra.pdf`}
+              href={`${import.meta.env.BASE_URL}Anand%20Kumar%20Mishra.pdf?v=20261203`}
               download="Anand Kumar Mishra.pdf"
-              target="_blank"
-              rel="noreferrer"
               className="btn-secondary"
               title="Download Anand Kumar Mishra Resume PDF"
             >
