@@ -1,0 +1,191 @@
+/* ==========================================================================
+   ANIMATIONS, SCROLL REVEALS & MICRO-INTERACTIONS
+   ========================================================================== */
+
+/* Scroll-Triggered Reveal System */
+.reveal-block {
+  opacity: 0;
+  will-change: opacity, transform;
+  transition:
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-fade-up {
+  transform: translateY(28px);
+}
+
+.reveal-fade-left {
+  transform: translateX(-28px);
+}
+
+.reveal-fade-right {
+  transform: translateX(28px);
+}
+
+.reveal-zoom-in {
+  transform: scale(0.95);
+}
+
+.reveal-block.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Above-the-fold Hero Entrance Sequence */
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-animate {
+  opacity: 0;
+  animation: heroEnter 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: calc(var(--hero-step, 0) * 90ms);
+}
+
+/* Floating Ambient Background Glows */
+@keyframes ambientFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -22px, 0) scale(1.06);
+  }
+}
+
+.glow-1 {
+  animation: ambientFloat 12s ease-in-out infinite;
+}
+
+.glow-2 {
+  animation: ambientFloat 15s ease-in-out infinite reverse;
+}
+
+/* Dynamic Tab & Filter Stagger Entrance */
+@keyframes cardStaggerIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.stagger-card {
+  animation: cardStaggerIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--stagger-index, 0) * 55ms);
+}
+
+@keyframes panelFadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.panel-animate {
+  animation: panelFadeSlide 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Navbar Interactive Underline Animation */
+.navbar-links a {
+  position: relative;
+}
+
+.navbar-links a::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent-primary);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.navbar-links a:hover::after,
+.navbar-links a.active::after {
+  transform: scaleX(1);
+}
+
+/* Button Sheen Sweep Effect on Primary & Submit Actions */
+.btn-primary,
+.submit-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before,
+.submit-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.28),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.55s ease;
+  pointer-events: none;
+}
+
+.btn-primary:hover::before,
+.submit-btn:hover::before {
+  left: 140%;
+}
+
+/* Smooth Motion Accessibility Preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-block,
+  .reveal-block.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-animate,
+  .stagger-card,
+  .panel-animate,
+  .glow-1,
+  .glow-2,
+  .pulse-dot,
+  .avail-pulse,
+  .whatsapp-pulse,
+  .whatsapp-live-dot,
+  .role-dynamic {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .btn-primary::before,
+  .submit-btn::before {
+    display: none;
+  }
+}

@@ -1,4 +1,6 @@
 import { EXPERIENCES } from '../data/experience'
+import { staggerStyle } from '../utils/motion'
+import Reveal from './Reveal'
 import SectionHeader from './SectionHeader'
 
 /**
@@ -19,9 +21,14 @@ function Experience() {
         subtitle="Practical industry training, full-stack software development, and real-world web application exposure."
       />
 
-      <div className="experience-container">
-        {EXPERIENCES.map((exp) => (
-          <div key={`${exp.company}-${exp.period}`} className="experience-card">
+      <Reveal variant="fade-up" delayMs={80}>
+        <div className="experience-container">
+          {EXPERIENCES.map((exp, index) => (
+            <div
+              key={`${exp.company}-${exp.period}`}
+              className="experience-card stagger-card"
+              style={staggerStyle(index)}
+            >
             <div className="experience-card-header">
               <div className="exp-company-info">
                 <div className="exp-icon-box" aria-hidden="true">🏢</div>
@@ -91,7 +98,8 @@ function Experience() {
             </div>
           </div>
         ))}
-      </div>
+        </div>
+      </Reveal>
     </section>
   )
 }

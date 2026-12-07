@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { CODE_SNIPPETS, CODE_TABS } from '../data/codeSnippets'
 import { copyToClipboard } from '../services/clipboardService'
 import type { CodeTab } from '../types/portfolio'
+import Reveal from './Reveal'
 import SectionHeader from './SectionHeader'
 
 interface CodeShowcaseProps {
@@ -44,7 +45,8 @@ function CodeShowcase({ onNotify }: CodeShowcaseProps) {
         subtitle="A glimpse into how I structure enterprise .NET Web APIs, Entity Framework Core queries, and transactional database scripts."
       />
 
-      <div className="code-viewer-container">
+      <Reveal variant="zoom-in" delayMs={80}>
+        <div className="code-viewer-container">
         <div className="code-tabs-bar" role="tablist" aria-label="Architecture code samples">
           {CODE_TABS.map((tab) => (
             <button
@@ -83,7 +85,7 @@ function CodeShowcase({ onNotify }: CodeShowcaseProps) {
             </div>
           </div>
 
-          <pre className="code-display font-mono">
+          <pre key={activeTab} className="code-display font-mono panel-animate">
             <code>{current.code}</code>
           </pre>
 
@@ -96,7 +98,8 @@ function CodeShowcase({ onNotify }: CodeShowcaseProps) {
             </div>
           </div>
         </div>
-      </div>
+        </div>
+      </Reveal>
     </section>
   )
 }

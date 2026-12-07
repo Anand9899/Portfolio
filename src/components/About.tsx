@@ -1,4 +1,5 @@
 import { CORE_STRENGTHS, EDUCATION_HISTORY } from '../data/about'
+import Reveal from './Reveal'
 import SectionHeader from './SectionHeader'
 
 /**
@@ -19,7 +20,8 @@ function About() {
       />
 
       <div className="about-grid">
-        <div className="about-narrative">
+        <Reveal variant="fade-left">
+          <div className="about-narrative">
           <h3 className="about-lead">
             Passionate .NET Developer building scalable web applications with ASP.NET Core, C#, and SQL Server.
           </h3>
@@ -55,7 +57,9 @@ function About() {
             </div>
           </div>
         </div>
+        </Reveal>
 
+        <Reveal variant="fade-right" delayMs={120}>
         <div className="about-education-column">
           <div className="timeline-header-card">
             <div className="edu-badge">
@@ -82,6 +86,7 @@ function About() {
             ))}
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   )

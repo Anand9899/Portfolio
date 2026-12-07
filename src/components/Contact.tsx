@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { SITE_CONFIG } from '../config/siteConfig'
 import { submitContactMessage } from '../services/contactService'
 import type { ContactFormData } from '../types/portfolio'
+import Reveal from './Reveal'
 import SectionHeader from './SectionHeader'
 
 interface ContactProps {
@@ -52,7 +53,8 @@ function Contact({ onCopyEmail, showToast }: ContactProps) {
       />
 
       <div className="contact-layout-grid">
-        <div className="contact-info-panel">
+        <Reveal variant="fade-left" delayMs={60}>
+          <div className="contact-info-panel">
           <div className="availability-card">
             <div className="avail-status">
               <span className="avail-pulse" aria-hidden="true"></span>
@@ -137,9 +139,11 @@ function Contact({ onCopyEmail, showToast }: ContactProps) {
               </span>
             </div>
           </div>
-        </div>
+          </div>
+        </Reveal>
 
-        <div className="contact-form-panel">
+        <Reveal variant="fade-right" delayMs={120}>
+          <div className="contact-form-panel">
           <div className="form-card">
             <h3 className="form-title">Send a Direct Message</h3>
             <p className="form-subtitle">
@@ -227,6 +231,7 @@ function Contact({ onCopyEmail, showToast }: ContactProps) {
             </form>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   )

@@ -1,4 +1,6 @@
 import { CERTIFICATIONS } from '../data/certifications'
+import { staggerStyle } from '../utils/motion'
+import Reveal from './Reveal'
 import SectionHeader from './SectionHeader'
 
 /**
@@ -18,9 +20,14 @@ function Certifications() {
         subtitle="Industry recognized certifications and specialized technical training completed from verified institutes."
       />
 
-      <div className="certifications-grid">
-        {CERTIFICATIONS.map((cert) => (
-          <div key={`${cert.title}-${cert.issuer}`} className="certification-card">
+      <Reveal variant="fade-up" delayMs={80}>
+        <div className="certifications-grid">
+          {CERTIFICATIONS.map((cert, index) => (
+            <div
+              key={`${cert.title}-${cert.issuer}`}
+              className="certification-card stagger-card"
+              style={staggerStyle(index)}
+            >
             <div className="cert-card-header">
               <div className="cert-icon-box" aria-hidden="true">
                 {cert.icon}
@@ -45,7 +52,8 @@ function Certifications() {
             </div>
           </div>
         ))}
-      </div>
+        </div>
+      </Reveal>
     </section>
   )
 }

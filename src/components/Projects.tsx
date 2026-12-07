@@ -1,7 +1,9 @@
 import { useMemo, useState } from 'react'
 import { PROJECT_FILTER_OPTIONS, PROJECTS } from '../data/projects'
 import type { ProjectCategory } from '../types/portfolio'
+import { staggerStyle } from '../utils/motion'
 import { GitHubIcon } from './Icons'
+import Reveal from './Reveal'
 import SectionHeader from './SectionHeader'
 
 function getCategoryCount(category: ProjectCategory): number {
@@ -29,30 +31,34 @@ function Projects() {
         subtitle="A showcase of full-stack web applications, robust backend APIs, and enterprise solutions built with .NET Core, Java, and modern web technologies."
       />
 
-      <div className="projects-toolbar">
-        <div className="projects-filter-tabs" role="tablist" aria-label="Project category filters">
-          {PROJECT_FILTER_OPTIONS.map((option) => (
-            <button
-              key={option.id}
-              type="button"
-              role="tab"
-              aria-selected={filter === option.id}
-              className={`filter-tab-btn ${filter === option.id ? 'active' : ''}`}
-              onClick={() => setFilter(option.id)}
-            >
-              {option.label} ({getCategoryCount(option.id)})
-            </button>
-          ))}
+      <Reveal variant="fade-up" delayMs={60}>
+        <div className="projects-toolbar">
+          <div className="projects-filter-tabs" role="tablist" aria-label="Project category filters">
+            {PROJECT_FILTER_OPTIONS.map((option) => (
+              <button
+                key={option.id}
+                type="button"
+                role="tab"
+                aria-selected={filter === option.id}
+                className={`filter-tab-btn ${filter === option.id ? 'active' : ''}`}
+                onClick={() => setFilter(option.id)}
+              >
+                {option.label} ({getCategoryCount(option.id)})
+              </button>
+            ))}
+          </div>
         </div>
-      </div>
+      </Reveal>
 
       {filteredProjects.length > 0 ? (
-        <div className="projects-grid">
-          {filteredProjects.map((project) => (
-            <div
-              key={project.id}
-              className={`project-showcase-card ${project.featured ? 'featured-card' : ''}`}
-            >
+        <Reveal variant="fade-up" delayMs={100}>
+          <div key={filter} className="projects-grid">
+            {filteredProjects.map((project, index) => (
+              <div
+                key={project.id}
+                className={`project-showcase-card stagger-card ${project.featured ? 'featured-card' : ''}`}
+                style={staggerStyle(index)}
+              >
               <div className="project-card-header">
                 <div className="project-meta">
                   <span className="project-index">{project.number}</span>
@@ -139,6 +145,7 @@ function Projects() {
             </div>
           ))}
         </div>
+        </Reveal>
       ) : (
         <div className="projects-empty-state">
           <div className="empty-icon" aria-hidden="true">

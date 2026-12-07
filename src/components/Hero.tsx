@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { SITE_CONFIG } from '../config/siteConfig'
 import { HERO_ROLES } from '../data/hero'
+import { heroStepStyle } from '../utils/motion'
 
 /**
  * Landing Hero section displaying profile headline, rotating developer roles,
@@ -24,28 +25,30 @@ function Hero() {
 
       <div className="hero-grid">
         <div className="hero-content">
-          <div className="status-pill">
+          <div className="status-pill hero-animate" style={heroStepStyle(0)}>
             <span className="pulse-dot" aria-hidden="true"></span>
             <span className="status-text">Available for Full-time Roles &amp; Internships • India &amp; Remote</span>
           </div>
 
-          <div className="hero-greeting">
+          <div className="hero-greeting hero-animate" style={heroStepStyle(1)}>
             <span className="greeting-line" aria-hidden="true"></span>
             <span>HELLO, I AM</span>
           </div>
 
-          <h1 className="hero-title">
+          <h1 className="hero-title hero-animate" style={heroStepStyle(2)}>
             Anand Kumar
             <span className="gradient-text"> Mishra</span>
             <span className="dot-accent">.</span>
           </h1>
 
-          <div className="role-slider-wrapper">
+          <div className="role-slider-wrapper hero-animate" style={heroStepStyle(3)}>
             <span className="role-prefix">&gt; </span>
-            <span className="role-dynamic">{HERO_ROLES[currentRoleIndex]}</span>
+            <span key={HERO_ROLES[currentRoleIndex]} className="role-dynamic">
+              {HERO_ROLES[currentRoleIndex]}
+            </span>
           </div>
 
-          <p className="hero-bio">
+          <p className="hero-bio hero-animate" style={heroStepStyle(4)}>
             Final-year MCA student (Expected 2027) at <strong>Mangalayatan University, Aligarh</strong> specializing in{' '}
             <strong>.NET Full Stack Development</strong>. Skilled in{' '}
             <strong>ASP.NET Core, ASP.NET MVC 5, C#, Web API, SQL Server, MySQL, HTML, CSS, JavaScript, and Bootstrap</strong>.
@@ -53,7 +56,7 @@ function Hero() {
             <strong>MVC Architecture, RESTful APIs, and CRUD operations</strong>.
           </p>
 
-          <div className="hero-cta-group">
+          <div className="hero-cta-group hero-animate" style={heroStepStyle(5)}>
             <a href="#projects" className="btn-primary">
               <span>View Projects</span>
               <svg
@@ -97,7 +100,7 @@ function Hero() {
             </a>
           </div>
 
-          <div className="hero-stats-row">
+          <div className="hero-stats-row hero-animate" style={heroStepStyle(6)}>
             <div className="stat-card">
               <span className="stat-number">MCA '27</span>
               <span className="stat-label">Mangalayatan Univ</span>
@@ -113,7 +116,7 @@ function Hero() {
           </div>
         </div>
 
-        <div className="hero-terminal-wrapper">
+        <div className="hero-terminal-wrapper hero-animate" style={heroStepStyle(3)}>
           <div className="code-terminal">
             <div className="terminal-header">
               <div className="terminal-dots" aria-hidden="true">
@@ -149,7 +152,7 @@ function Hero() {
 
             <div className="terminal-body font-mono">
               {activeTab === 'csharp' ? (
-                <div className="code-content">
+                <div key="csharp" className="code-content panel-animate">
                   <div className="code-line"><span className="c-keyword">using</span> <span className="c-namespace">Microsoft.AspNetCore.Mvc</span>;</div>
                   <div className="code-line"><span className="c-keyword">using</span> <span className="c-namespace">Anand.Portfolio.Models</span>;</div>
                   <div className="code-line">&nbsp;</div>
@@ -173,7 +176,7 @@ function Hero() {
                   <div className="code-line">{'}'}</div>
                 </div>
               ) : (
-                <div className="code-content">
+                <div key="json" className="code-content panel-animate">
                   <div className="code-line">{'{'}</div>
                   <div className="code-line">&nbsp;&nbsp;<span className="c-prop">"name"</span>: <span className="c-str">"{SITE_CONFIG.fullName}"</span>,</div>
                   <div className="code-line">&nbsp;&nbsp;<span className="c-prop">"designation"</span>: <span className="c-str">"{SITE_CONFIG.roleTitle}"</span>,</div>
