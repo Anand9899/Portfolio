@@ -17,6 +17,15 @@ function Certifications() {
   // Certified technical credentials from Anand's official resume
   const certs: CertificationItem[] = [
     {
+      title: 'Full Stack .NET Developer Internship Certificate',
+      issuer: 'MNJ Software Pvt. Ltd.',
+      year: 'Sep 07 – Nov 25, 2026',
+      icon: '💼',
+      badgeColor: '#2563eb',
+      skillsCovered: ['ASP.NET Core 10', 'React 19', 'SQL Server (17 Tables)', 'JWT & PBKDF2 Auth', 'IDOR Security', 'xUnit Tests'],
+      description: 'Engineered a 7-step candidate application wizard and HR Admin dashboard with role-based JWT auth, magic-byte upload validation, transactional correction emails, and 35 automated xUnit tests.'
+    },
+    {
       title: 'Full Stack Development Internship Certificate',
       issuer: 'Sysslan IT Solutions',
       year: 'Sep 2026',

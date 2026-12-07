@@ -1,10 +1,54 @@
+type ExperienceItem = {
+  role: string
+  company: string
+  period: string
+  type: string
+  location?: string
+  certificate: string
+  summary: string
+  bullets: string[]
+  skills: string[]
+  highlights: { label: string; val: string }[]
+}
+
 /**
- * Experience Component - Industry Training & Full Stack Internship
- * Highlights professional experience at Sysslan IT Solutions with tech stack,
- * core responsibilities, and certificate credentials.
+ * Experience Component - Industry Training & Full Stack Internships
+ * Highlights professional internship experience at MNJ Software Pvt. Ltd. and Sysslan IT Solutions
+ * with tech stack, core responsibilities, and certificate credentials.
  */
 function Experience() {
-  const experiences = [
+  const experiences: ExperienceItem[] = [
+    {
+      role: 'Full Stack .NET Developer Intern',
+      company: 'MNJ Software Pvt. Ltd.',
+      period: 'Sep 07 – Nov 25, 2026',
+      type: 'Internship',
+      certificate: 'MNJ Software Pvt. Ltd. | Full Stack .Net Developer Sep 07 – Nov 25, 2026',
+      summary: 'Built an enterprise 7-step candidate application platform and HR administration dashboard using React 19, ASP.NET Core 10, and SQL Server with hardened API security, transactional email workflows, and automated xUnit testing.',
+      bullets: [
+        'Built a 7-step candidate application wizard in React 19 and ASP.NET Core 10 backed by 17 SQL Server tables.',
+        'Secured APIs with role-based JWT auth, PBKDF2 hashing, ownership IDOR checks, and magic-byte file upload validation.',
+        'Developed an HR Admin dashboard with search, pipeline filters, transactional correction emails, document preview, and CSV export.',
+        'Eliminated N+1 list queries and added 35 automated xUnit unit and integration tests for reliability.'
+      ],
+      skills: [
+        'ASP.NET Core 10',
+        'React 19',
+        'C#',
+        'SQL Server (17 Tables)',
+        'JWT Auth',
+        'PBKDF2 Hashing',
+        'IDOR Security',
+        'xUnit Testing',
+        'RESTful APIs',
+        'CSV Export'
+      ],
+      highlights: [
+        { label: 'Stack', val: 'React 19, ASP.NET Core 10 & SQL Server' },
+        { label: 'Database & Tests', val: '17 SQL Tables & 35 xUnit Tests' },
+        { label: 'Security', val: 'JWT Auth, PBKDF2 & IDOR Checks' }
+      ]
+    },
     {
       role: 'Full Stack Development Intern',
       company: 'Sysslan IT Solutions',
@@ -69,8 +113,12 @@ function Experience() {
                   <h3 className="exp-role-title">{exp.role}</h3>
                   <div className="exp-company-name">
                     <span>{exp.company}</span>
-                    <span className="exp-dot-sep">•</span>
-                    <span className="exp-location">{exp.location}</span>
+                    {exp.location && (
+                      <>
+                        <span className="exp-dot-sep">•</span>
+                        <span className="exp-location">{exp.location}</span>
+                      </>
+                    )}
                   </div>
                 </div>
               </div>

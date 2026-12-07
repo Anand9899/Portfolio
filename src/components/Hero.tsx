@@ -7,7 +7,7 @@ import { useState, useEffect } from 'react'
  * - Animated rotating role headlines (.NET Developer, ASP.NET Core Specialist, etc.)
  * - Professional bio summary
  * - Key Action Buttons: "View Projects" and "Download Resume"
- * - Quick metric counters (MCA '27, BCA '25, 4+ Certifications)
+ * - Quick metric counters (MCA '27, BCA '25, 5+ Certifications)
  * - Interactive C# / JSON Developer Terminal Widget
  */
 function Hero() {
@@ -112,7 +112,7 @@ function Hero() {
               <span className="stat-label">MMHAPU Patna</span>
             </div>
             <div className="stat-card">
-              <span className="stat-number">4+</span>
+              <span className="stat-number">5+</span>
               <span className="stat-label">Industry Certifications</span>
             </div>
           </div>
