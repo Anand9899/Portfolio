@@ -1,0 +1,126 @@
+/* ==========================================================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-container {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-layout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .mobile-toggle-btn {
+    display: flex;
+  }
+
+  .mobile-menu-drawer {
+    display: block;
+    max-height: 0;
+    overflow: hidden;
+    background: var(--nav-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--card-border);
+    transition: max-height 0.35s ease;
+  }
+
+  .mobile-menu-drawer.open {
+    max-height: 450px;
+  }
+
+  .mobile-menu-links {
+    display: flex;
+    flex-direction: column;
+    padding: 16px 24px 24px;
+    gap: 14px;
+  }
+
+  .mobile-menu-links a {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--card-border);
+  }
+
+  .mobile-menu-links a.active {
+    color: var(--accent-primary);
+  }
+
+  .hero-section {
+    padding-top: 110px;
+    padding-bottom: 60px;
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .hero-stats-row {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .about-facts-grid,
+  .strengths-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .github-stats-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .github-banner-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .github-profile-link-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .project-showcase-card,
+  .experience-card {
+    padding: 22px;
+  }
+
+  .footer-bottom-container {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

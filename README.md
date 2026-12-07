@@ -6,6 +6,7 @@
 
   <br />
 
+  [![Live Portfolio](https://img.shields.io/badge/Live-Vercel-000000?style=for-the-badge&logo=vercel)](https://portfolio-anand9899.vercel.app/)
   [![GitHub followers](https://img.shields.io/github/followers/Anand9899?label=Follow%20%40Anand9899&style=for-the-badge&color=18181B&logo=github)](https://github.com/Anand9899)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/anand-kumar-mishra-3b4a9717a/)
   [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anandmishra02.com@gmail.com)
@@ -23,13 +24,13 @@
 ## 📌 Table of Contents
 
 - [About Me](#-about-me)
-- [Key Features](#-key-features)
-- [Tech Stack](#-tech-stack)
-- [Featured Projects](#-featured-projects)
+- [Engineering Highlights](#-engineering-highlights)
+- [Work & Internship Experience](#-work--internship-experience)
+- [Featured Projects (11 Public Repos)](#-featured-projects)
 - [Architecture & Code Showcase](#-architecture--code-showcase)
 - [Education & Certifications](#-education--certifications)
-- [Project Directory Structure](#-project-directory-structure)
-- [Getting Started Locally](#-getting-started-locally)
+- [Modular Project Architecture](#-modular-project-architecture)
+- [Getting Started & Quality Checks](#-getting-started--quality-checks)
 - [Connect With Me](#-connect-with-me)
 - [License](#-license)
 
@@ -37,240 +38,134 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Anand Kumar Mishra**, a passionate and detail-oriented **.NET Full Stack Developer** and final-year **MCA Student (Expected 2027)** based in **Ashok Nagar, Delhi, India**. 
+Hello! I'm **Anand Kumar Mishra**, a passionate **.NET Full Stack Developer** and final-year **MCA Student (Expected 2027)** based in **Ashok Nagar, Delhi, India**.
 
-I specialize in architecting scalable backend APIs and responsive frontend applications using **C#, ASP.NET Core (.NET 8), ASP.NET MVC 5, Entity Framework Core, SQL Server, Node.js, Express, MongoDB, and modern React + TypeScript**.
+I engineer scalable REST APIs, relational schemas, and responsive frontend applications using **C#, ASP.NET Core (8/10), ASP.NET MVC 5, Entity Framework Core, SQL Server, React 19, TypeScript, Node.js, and Java**.
 
-- 🔭 **Focus**: Scalable Web APIs, Clean Architecture, Database Performance & Modern UI/UX.
-- 🎓 **Education**: Master of Computer Applications (MCA) @ Mangalayatan University (2025–2027) & BCA (73.08%, 2021–2025).
-- 💼 **Experience**: Hands-on full-stack development across .NET ecosystems, MERN stack, Java Web Technologies, and SQL database management.
-- 🎯 **Career Goal**: Contributing as a .NET Full Stack Developer in high-impact, growth-oriented engineering teams.
-
----
-
-## ✨ Key Features of this Portfolio
-
-- 🌓 **Dark & Light Mode Support**: Smooth theme switching with custom CSS variables and persistent localStorage state.
-- ⚡ **Lightning Fast Performance**: Built with React 19, TypeScript, and Vite for optimal build times and zero runtime lag.
-- 💎 **Cyber-Sleek Glassmorphic Design**: Custom CSS typography (`Outfit`, `Plus Jakarta Sans`, `JetBrains Mono`), gradient glows, and refined micro-interactions.
-- 💻 **Interactive Code Architecture Showcase**: Live interactive tabs demonstrating real-world .NET 8 Web API Controllers, Generic Repository Pattern, EF Core DbContext, and SQL Stored Procedures.
-- 📁 **Direct Resume Integration**: Dedicated resume download functionality with local PDF assets.
-- 📱 **100% Responsive**: Optimized for ultra-wide screens, laptops, tablets, and mobile devices.
-- 🔍 **Real-Time Project Filtering**: Filter projects seamlessly across **All, Full Stack, ASP.NET & C#, Frontend, and Java**.
+- 🔭 **Focus:** Clean Architecture, Secure REST APIs, SQL Optimization & Modern UI Engineering
+- 🎓 **Education:** Master of Computer Applications (MCA) @ Mangalayatan University (2025–2027) & BCA @ MMHAPU Patna (2021–2025)
+- 🌐 **Live Site:** [portfolio-anand9899.vercel.app](https://portfolio-anand9899.vercel.app/)
 
 ---
 
-## 🛠 Tech Stack
+## ✨ Engineering Highlights
 
-### Languages & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET%208-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/ASP.NET%20MVC%205-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript%20(ES6+)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-</p>
-
-### Databases & ORM
-<p>
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="EF Core" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
-</p>
-
-### Tools, Testing & DevOps
-<p>
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" alt="Visual Studio" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Swagger%20OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-</p>
+- **Strict TypeScript 6 Architecture (`"strict": true`)**: Centralized domain types (`src/types/`), externalized data modules (`src/data/`), and shared site config (`src/config/`).
+- **Custom Hooks & Service Isolation**: `IntersectionObserver` + `requestAnimationFrame` ScrollSpy (`useScrollSpy`), frame-throttled reading progress laser (`useScrollProgress`), safe timer-managed toasts (`useToast`), and dedicated `contactService` / `clipboardService`.
+- **Error Resilience & Accessibility**: Global `ErrorBoundary` recovery UI, semantic `tablist`/`tab` ARIA roles, `aria-live` status toasts, and accessible dark/light theme switching.
+- **Modular CSS Design System**: Structured design tokens and component-group stylesheets (`src/styles/*.css`) with zero external CSS framework bloat.
+- **Automated Testing & CI**: Unit and component tests powered by **Vitest** and **React Testing Library**, enforced alongside `oxlint` and strict `tsc` builds in GitHub Actions.
 
 ---
 
-## 💼 Featured Projects
+## 💼 Work & Internship Experience
 
-### 01. [Event Feedback Management System](https://github.com/Anand9899/EventFeedbackManagementSystem)
-> **Category:** Full Stack Node.js & MongoDB | **Role:** Full Stack Developer
-- Architected a comprehensive event feedback management system using **Node.js, Express.js, and MongoDB**.
-- Implemented secure user authentication and authorization using **JSON Web Tokens (JWT)** and **bcrypt password hashing**.
-- Designed responsive user interfaces with **HTML5, CSS3, and modern JavaScript** for exploring events and submitting ratings.
-- Engineered RESTful API endpoints for managing event catalogues, feedback submissions, and administrative reviews.
-- **Tech Stack:** `Node.js`, `Express.js`, `MongoDB`, `JWT Auth`, `JavaScript (ES6+)`, `HTML5`, `CSS3`, `REST APIs`, `Mongoose`
-- 🔗 **Repo:** [github.com/Anand9899/EventFeedbackManagementSystem](https://github.com/Anand9899/EventFeedbackManagementSystem)
+1. **Full Stack .NET Developer Intern — MNJ Software Pvt. Ltd.** *(Sep 07 – Nov 25, 2026)*
+   - Built a 7-step candidate application wizard in React 19 and ASP.NET Core 10 backed by 17 SQL Server tables.
+   - Secured APIs with role-based JWT auth, PBKDF2 hashing, ownership IDOR checks, and magic-byte file upload validation.
+   - Developed an HR Admin dashboard with search, pipeline filters, transactional correction emails, document preview, and CSV export.
+   - Eliminated N+1 list queries and added 35 automated xUnit unit and integration tests for reliability.
 
----
-
-### 02. [Simon Game (Interactive Web App)](https://github.com/Anand9899/Simon-Game)
-> **Category:** Frontend & JavaScript | **Role:** Frontend Developer
-- Developed an interactive Simon memory game utilizing vanilla **HTML5, CSS3, and JavaScript**.
-- Implemented random color sequence generation and user input validation algorithms for game state management.
-- Applied advanced **DOM Manipulation and Event Handling** to create responsive visual and audio feedback.
-- Designed level progression logic with interactive animations and game-over handling.
-- **Tech Stack:** `HTML5`, `CSS3`, `JavaScript (ES6+)`, `DOM Manipulation`, `Event Handling`
-- 🔗 **Repo:** [github.com/Anand9899/Simon-Game](https://github.com/Anand9899/Simon-Game)
+2. **Full Stack Development Intern — Sysslan IT Solutions** *(Aug 2026 – Sep 2026)*
+   - Built full-stack web workflows with responsive UI interfaces, backend RESTful APIs, authentication, and SQL Server CRUD operations.
 
 ---
 
-### 03. [CRN Product API (.NET 8)](https://github.com/Anand9899/CRN.ProductAPI)
-> **Category:** ASP.NET Core Web API | **Role:** Backend Developer
-- Engineered an enterprise-grade RESTful Web API using **ASP.NET Core (.NET 8), C#, and Entity Framework Core**.
-- Implemented **JWT Bearer Token** authentication, role-based access control, and request payload validation.
-- Configured **SQL Server** database with Code-First migrations, index optimization, and seed data scripts.
-- Integrated **Swagger / OpenAPI** for interactive endpoint testing and configured Docker containerization.
-- **Tech Stack:** `.NET 8`, `ASP.NET Core`, `C#`, `EF Core`, `SQL Server`, `JWT Auth`, `Docker`, `Swagger`
-- 🔗 **Repo:** [github.com/Anand9899/CRN.ProductAPI](https://github.com/Anand9899/CRN.ProductAPI)
+## 📂 Featured Projects
 
----
+Showcasing all **11 public coding repositories** from [github.com/Anand9899](https://github.com/Anand9899):
 
-### 04. [E-Tutorial Learning Management Platform](https://github.com/Anand9899/E-Tutorial-)
-> **Category:** Java & MySQL | **Role:** Full Stack Java Developer
-- Developed a dynamic e-learning management platform using **Java Servlets, JSP, JDBC, and MySQL**.
-- Built student course enrollment pipelines and administrative content publishing modules.
-- Designed normalized relational database schemas with secure session filters and CRUD operations.
-- **Tech Stack:** `Java`, `JSP`, `Servlets`, `JDBC`, `MySQL`, `HTML`, `CSS`, `Bootstrap`
-- 🔗 **Repo:** [github.com/Anand9899/E-Tutorial-](https://github.com/Anand9899/E-Tutorial-)
+| # | Project | Primary Stack | Repository |
+| :-: | :--- | :--- | :--- |
+| 01 | **E-Commerce Web Application** | ASP.NET Core 8, C#, EF Core, SQL Server | [Anand9899/E-Commerce](https://github.com/Anand9899/E-Commerce) |
+| 02 | **HireFlow Applicant Portal** | ASP.NET Core Web API, C#, SQLite | [Anand9899/HireFlow](https://github.com/Anand9899/HireFlow) |
+| 03 | **Event Feedback Management System** | Node.js, Express, MongoDB, JWT | [Anand9899/EventFeedbackManagementSystem](https://github.com/Anand9899/EventFeedbackManagementSystem) |
+| 04 | **CRN Product API** | .NET 8 Web API, Docker, Swagger | [Anand9899/CRN.ProductAPI](https://github.com/Anand9899/CRN.ProductAPI) |
+| 05 | **E-Tutorial Learning Portal** | Java, JSP, Servlets, JDBC, MySQL | [Anand9899/E-Tutorial-](https://github.com/Anand9899/E-Tutorial-) |
+| 06 | **AI Voice Assistant** | JavaScript, Web Speech API | [Anand9899/AI-Assistance](https://github.com/Anand9899/AI-Assistance) |
+| 07 | **Developer Portfolio Showcase** | React 19, TypeScript, Vite | [Anand9899/Portfolio](https://github.com/Anand9899/Portfolio) |
+| 08 | **Birthday Celebration Gala** | JavaScript, HTML5 Canvas, Web Audio | [Anand9899/birthday-celebration-gala](https://github.com/Anand9899/birthday-celebration-gala) |
+| 09 | **Simon Memory Game** | HTML5, CSS3, JavaScript | [Anand9899/Simon-Game](https://github.com/Anand9899/Simon-Game) |
+| 10 | **Neon Digital Clock** | JavaScript, CSS3 Glow Effects | [Anand9899/Digital-Clock](https://github.com/Anand9899/Digital-Clock) |
+| 11 | **Kids Interactive Learning App** | JavaScript, Audio Integration | [Anand9899/Kids-App](https://github.com/Anand9899/Kids-App) |
 
 ---
 
 ## 🏛 Architecture & Code Showcase
 
-This portfolio contains an interactive live code showcase illustrating Clean Architecture principles in enterprise .NET:
+Interactive live code samples with one-click clipboard copy illustrating clean enterprise .NET design:
 
-1. **`ProductsController.cs`**: ASP.NET Core Web API controller with Dependency Injection, asynchronous `ActionResult<T>` responses, Swagger annotations, and status code standards.
-2. **`ProductRepository.cs`**: Generic Repository Pattern implementation utilizing Entity Framework Core, LINQ queries, and transaction management.
-3. **`AppDbContext.cs`**: EF Core Database Context configuring `Fluent API` entity relationships, indexes, auditing fields, and Decimal precision.
-4. **`sp_GetSalesReport.sql`**: High-performance SQL Server Stored Procedure with Common Table Expressions (CTE), aggregations, `TRY...CATCH` error handling, and `NOLOCK` optimizations.
+1. **`ProductsController.cs`** — Dependency Injection, asynchronous `Task<IActionResult>` endpoints, Swagger annotations.
+2. **`ProductRepository.cs`** — Repository Pattern, `AsNoTracking()` reads, LINQ filtering & pagination.
+3. **`AppDbContext.cs`** — EF Core Fluent API keys, precision constraints, unique indexes, cascade rules.
+4. **`GetRecruitmentAnalytics.sql`** — T-SQL Stored Procedure with CTEs, parameterized filtering, and rate metrics.
 
 ---
 
 ## 🎓 Education & Certifications
 
-### 🎓 Academic Qualifications
-| Degree / Certificate | Institution | Timeline | Grade / Status |
-| :--- | :--- | :--- | :--- |
-| **Master of Computer Applications (MCA)** | Mangalayatan University, Aligarh | 2025 — 2027 | Pursuing (Final Year) |
-| **Bachelor of Computer Applications (BCA)** | MMHAPU, Patna | 2021 — 2025 | **73.08%** (First Class) |
-| **Intermediate (10+2 Science - PCM)** | BSEB, Bihar | 2019 — 2021 | **61.4%** |
-| **Matriculation (10th Standard)** | BSEB, Bihar | 2018 — 2019 | **62.8%** |
-
-### 📜 Professional Certifications
-- 🏆 **Full Stack Web Development** — *Apna College (2024)* (HTML, CSS, JS, Node.js, Express, MongoDB, REST)
-- 🏆 **DSA with Java** — *Apna College (2024)* (Algorithms, Data Structures, Complexity Analysis)
-- 🏆 **Java Expert Certification** — *DUCAT Institute, Noida (2025)* (Core Java, OOP, Collections, Multithreading)
-- 🏆 **Power BI Complete Course** — *Skill Course (2025)* (DAX, Data Modeling, Dashboard Design)
+- **MCA** — Mangalayatan University, Aligarh *(2025 – Expected 2027)*
+- **BCA** — MMHAPU, Patna *(2021 – 2025)*
+- **Certifications (6):** MNJ Software Pvt. Ltd. Full Stack .NET Internship (2026), Sysslan IT Solutions Full Stack Internship (2026), Full Stack Web Dev — Apna College (2024), DSA with Java — Apna College (2024), Java Expert — Ducat (2025), Microsoft Power BI — Skill Course (2025).
 
 ---
 
-## 📁 Project Directory Structure
+## 📁 Modular Project Architecture
 
 ```text
 Portfolio/
+├── .github/workflows/deploy.yml   # CI Pipeline: typecheck, lint, test & build
 ├── public/
-│   ├── Anand Kumar Mishra.pdf    # Local Resume PDF asset
-│   └── favicon.svg               # Brand Favicon
+│   ├── Anand Kumar Mishra.pdf     # Direct downloadable resume PDF
+│   ├── favicon.svg / .png / .jpg  # Multi-format browser icons
+│   └── logo.png                   # OpenGraph social share banner
 ├── src/
-│   ├── components/
-│   │   ├── Navbar.tsx            # Header Navigation & Dark Mode Toggle
-│   │   ├── Hero.tsx              # Hero Section & Terminal Showcase
-│   │   ├── About.tsx             # About & Education Timeline
-│   │   ├── Skills.tsx            # Skill Filter Tabs & Proficiency
-│   │   ├── Certifications.tsx    # Credential Cards Grid
-│   │   ├── Projects.tsx          # Key Projects Showcase & Source Links
-│   │   ├── CodeShowcase.tsx      # Clean Architecture Interactive Tabs
-│   │   ├── Contact.tsx           # Get in Touch & Direct Mail Form
-│   │   └── Footer.tsx            # Footer Links & Copyright
-│   ├── App.tsx                   # Main App State, ScrollSpy & Toast Alerts
-│   ├── App.css                   # Comprehensive Design System & Styles
-│   ├── index.css                 # Base Resets & Global CSS
-│   └── main.tsx                  # Application Entry Point
-├── index.html                    # SEO Meta Tags & Google Fonts
-├── package.json                  # Dependencies & Scripts
-├── tsconfig.json                 # TypeScript Configuration
-├── vite.config.ts                # Vite Bundler Configuration
-└── README.md                     # Repository Documentation
+│   ├── config/siteConfig.ts       # Profile metadata, URLs & integration endpoints
+│   ├── types/portfolio.ts         # Shared strict TypeScript interfaces
+│   ├── data/                      # Separated static domain datasets (7 modules)
+│   ├── hooks/                     # Custom React hooks (Theme, Toast, ScrollSpy, Progress)
+│   ├── services/                  # Contact Web3Forms API & Clipboard services
+│   ├── styles/                    # Modular CSS stylesheets (tokens, layout, sections, responsive)
+│   ├── components/                # UI components, SectionHeader, Icons & ErrorBoundary
+│   └── test/                      # Vitest + React Testing Library automated test suites
+├── index.html                     # SEO & OpenGraph/Twitter meta tags
+├── vitest.config.ts               # Vitest JSDOM test configuration
+└── vite.config.ts                 # Vite bundler configuration
 ```
 
 ---
 
-## 💻 Getting Started Locally
+## 💻 Getting Started & Quality Checks
 
-### Prerequisites
-- [Node.js](https://nodejs.org/) (version 18.0 or higher recommended)
-- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+### Setup
+```bash
+git clone https://github.com/Anand9899/Portfolio.git
+cd Portfolio
+npm install
+```
 
-### Installation & Run
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/Anand9899/Portfolio.git
-   cd Portfolio
-   ```
-
-2. **Install Dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the Development Server:**
-   ```bash
-   npm run dev
-   ```
-   Open your browser and navigate to `http://localhost:5173` to view the website.
-
-4. **Build for Production:**
-   ```bash
-   npm run build
-   ```
-
-5. **Preview Production Build:**
-   ```bash
-   npm run preview
-   ```
+### Scripts
+| Command | Purpose |
+| :--- | :--- |
+| `npm run dev` | Start local Vite dev server |
+| `npm run typecheck` | Run strict TypeScript validation (`tsc -b --noEmit`) |
+| `npm run lint` | Run `oxlint` static analysis (`0 warnings, 0 errors`) |
+| `npm test` | Run Vitest automated unit & component test suite |
+| `npm run build` | Type-check and compile optimized production bundle |
+| `npm run preview` | Preview production bundle locally |
 
 ---
 
 ## 📬 Connect With Me
 
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/anand-kumar-mishra-3b4a9717a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Anand%20Kumar%20Mishra-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Anand9899">
-    <img src="https://img.shields.io/badge/GitHub-Anand9899-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:anandmishra02.com@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anandmishra02.com%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="tel:+919576989908">
-    <img src="https://img.shields.io/badge/Phone-%2B91--9576989908-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
-  </a>
-
-  <br /><br />
-  📍 **Location:** Ashok Nagar, Delhi, India (Open to Relocation & Remote)
-</div>
+- **Portfolio:** [portfolio-anand9899.vercel.app](https://portfolio-anand9899.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/anand-kumar-mishra-3b4a9717a](https://www.linkedin.com/in/anand-kumar-mishra-3b4a9717a/)
+- **GitHub:** [github.com/Anand9899](https://github.com/Anand9899)
+- **Email:** [anandmishra02.com@gmail.com](mailto:anandmishra02.com@gmail.com)
+- **Location:** Ashok Nagar, Delhi, India
 
 ---
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
-
-<div align="center">
-  <sub>Designed & Developed with ❤️ by <b>Anand Kumar Mishra</b></sub>
-</div>
+This project is open source under the [MIT License](LICENSE).

@@ -1,0 +1,200 @@
+/* ==========================================================================
+   ANAND KUMAR MISHRA - PORTFOLIO DESIGN SYSTEM & STYLESHEET
+   ========================================================================== */
+
+:root {
+  --font-main: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Outfit', 'Plus Jakarta Sans', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+  --transition-slow: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+/* ==========================================================================
+   THEME VARIABLES
+   ========================================================================== */
+
+.app.dark {
+  --bg-primary: #08090f;
+  --bg-secondary: #0e1018;
+  --bg-tertiary: #141724;
+  --card-bg: rgba(16, 19, 30, 0.82);
+  --card-bg-solid: #10131e;
+  --card-border: rgba(255, 255, 255, 0.1);
+  --card-border-hover: rgba(245, 158, 11, 0.45);
+  
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  
+  --accent-primary: #f59e0b;      /* Amber / Gold */
+  --accent-glow: rgba(245, 158, 11, 0.25);
+  --accent-secondary: #6366f1;    /* Indigo */
+  --accent-cyan: #06b6d4;
+  --accent-emerald: #10b981;
+  
+  --nav-bg: rgba(8, 9, 15, 0.9);
+  --terminal-bg: #0b0d14;
+  --terminal-header: #121520;
+  
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 25px -3px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 40px -5px rgba(0, 0, 0, 0.7);
+  --shadow-accent: 0 0 25px rgba(245, 158, 11, 0.2);
+}
+
+.app.light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-tertiary: #e2e8f0;
+  --card-bg: rgba(255, 255, 255, 0.9);
+  --card-bg-solid: #ffffff;
+  --card-border: rgba(0, 0, 0, 0.08);
+  --card-border-hover: rgba(217, 119, 6, 0.5);
+  
+  --text-primary: #090d16;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  
+  --accent-primary: #d97706;      /* Rich Amber */
+  --accent-glow: rgba(217, 119, 6, 0.15);
+  --accent-secondary: #4f46e5;
+  --accent-cyan: #0891b2;
+  --accent-emerald: #059669;
+  
+  --nav-bg: rgba(248, 250, 252, 0.9);
+  --terminal-bg: #ffffff;
+  --terminal-header: #f1f5f9;
+  
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.1);
+  --shadow-accent: 0 0 20px rgba(217, 119, 6, 0.15);
+}
+
+.app {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  width: 100%;
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.app.dark {
+  background-color: #080a12;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.08) 0%, transparent 60%),
+    radial-gradient(circle at 85% 25%, rgba(99, 102, 241, 0.06) 0%, transparent 45%),
+    radial-gradient(circle at 15% 65%, rgba(16, 185, 129, 0.05) 0%, transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+  background-attachment: fixed;
+}
+
+.app.light {
+  background-color: #f8fafc;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(217, 119, 6, 0.06) 0%, transparent 50%),
+    linear-gradient(rgba(0, 0, 0, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 56px 56px, 56px 56px;
+  background-attachment: fixed;
+}
+
+/* ==========================================================================
+   AMBIENT GLOWS & ATMOSPHERE
+   ========================================================================== */
+
+.ambient-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.15;
+}
+
+.glow-1 {
+  top: 5%;
+  right: 5%;
+  background: radial-gradient(circle, var(--accent-primary), transparent 70%);
+}
+
+.glow-2 {
+  top: 40%;
+  left: 5%;
+  background: radial-gradient(circle, var(--accent-secondary), transparent 70%);
+}
+
+/* ==========================================================================
+   GLOBAL SECTION WRAPPER & HEADERS
+   ========================================================================== */
+
+.section-wrapper {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 100px clamp(20px, 3.5vw, 60px);
+  position: relative;
+  z-index: 1;
+}
+
+.section-header {
+  margin-bottom: 50px;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-primary);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.section-tag .tag-line {
+  display: inline-block;
+  width: 32px;
+  height: 2px;
+  background: var(--accent-primary);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.8vw, 54px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.section-title span {
+  color: var(--accent-primary);
+}
+
+.section-subtitle {
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  max-width: 860px;
+}
+

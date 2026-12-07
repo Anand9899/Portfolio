@@ -1,243 +1,51 @@
-import { useState } from 'react'
-
-// Available Skill Categories matching the resume sections
-type SkillCategory = 'all' | 'backend' | 'frontend' | 'concepts' | 'database' | 'tools'
-
-// Skill data structure
-type SkillItem = {
-  name: string
-  category: 'backend' | 'frontend' | 'concepts' | 'database' | 'tools'
-  categoryLabel: string
-  level: string
-  proficiency: number
-  icon: string
-  desc: string
-}
+import { useMemo, useState } from 'react'
+import { SKILL_CATEGORY_OPTIONS, SKILLS } from '../data/skills'
+import type { SkillCategory } from '../types/portfolio'
+import SectionHeader from './SectionHeader'
 
 /**
- * Skills Component - Technical Arsenal Matrix
- * Features:
- * - Dynamic Category Filtering Tabs (All, Backend, Frontend, Concepts, SQL, Tools)
- * - Visual proficiency progress indicators
- * - Level badges (Advanced / Proficient)
- * - Exact skills directly from Anand's official resume
+ * Filterable technical skill matrix driven by the externalized skill catalog.
  */
 function Skills() {
-  // State for active filter tab (defaults to 'all')
   const [activeCategory, setActiveCategory] = useState<SkillCategory>('all')
 
-  // Comprehensive skills list
-  const skills: SkillItem[] = [
-    // 1. Backend & .NET Skills
-    {
-      name: 'ASP.NET Core',
-      category: 'backend',
-      categoryLabel: 'Backend',
-      level: 'Advanced',
-      proficiency: 92,
-      icon: '⚡',
-      desc: 'High-performance cross-platform web APIs, dependency injection, and asynchronous request pipelines.'
-    },
-    {
-      name: 'ASP.NET MVC 5',
-      category: 'backend',
-      categoryLabel: 'Backend',
-      level: 'Advanced',
-      proficiency: 90,
-      icon: '📐',
-      desc: 'Model-View-Controller pattern, Razor views, routing, session handling, and authentication filters.'
-    },
-    {
-      name: 'ASP.NET Core Web API',
-      category: 'backend',
-      categoryLabel: 'Backend',
-      level: 'Advanced',
-      proficiency: 92,
-      icon: '🌐',
-      desc: 'Designing and building secure RESTful APIs, Swagger integration, and JSON data transfer.'
-    },
-    {
-      name: 'C# (C Sharp)',
-      category: 'backend',
-      categoryLabel: 'Backend',
-      level: 'Advanced',
-      proficiency: 94,
-      icon: '🔷',
-      desc: 'Object-Oriented Programming (OOP), LINQ queries, Generics, Async/Await, and modern C# features.'
-    },
-    {
-      name: 'ASP.NET Web Forms',
-      category: 'backend',
-      categoryLabel: 'Backend',
-      level: 'Proficient',
-      proficiency: 82,
-      icon: '📄',
-      desc: 'Server controls, event-driven web development, view state management, and legacy maintenance.'
-    },
+  const filteredSkills = useMemo(() => {
+    if (activeCategory === 'all') return SKILLS
+    return SKILLS.filter((skill) => skill.category === activeCategory)
+  }, [activeCategory])
 
-    // 2. Frontend Skills
-    {
-      name: 'HTML & HTML5',
-      category: 'frontend',
-      categoryLabel: 'Frontend',
-      level: 'Advanced',
-      proficiency: 95,
-      icon: '🌐',
-      desc: 'Semantic web layouts, accessible forms, multimedia elements, and clean document structure.'
-    },
-    {
-      name: 'CSS & CSS3',
-      category: 'frontend',
-      categoryLabel: 'Frontend',
-      level: 'Advanced',
-      proficiency: 90,
-      icon: '🎨',
-      desc: 'Responsive web design, Flexbox, CSS Grid, media queries, animations, and custom styling.'
-    },
-    {
-      name: 'JavaScript (ES6+)',
-      category: 'frontend',
-      categoryLabel: 'Frontend',
-      level: 'Advanced',
-      proficiency: 88,
-      icon: '📜',
-      desc: 'DOM manipulation, event handling, asynchronous JavaScript, Fetch API, and dynamic UI interactions.'
-    },
-    {
-      name: 'Bootstrap 5',
-      category: 'frontend',
-      categoryLabel: 'Frontend',
-      level: 'Advanced',
-      proficiency: 92,
-      icon: '🅱️',
-      desc: 'Rapid mobile-first responsive layout design, utility classes, navigation bars, and modals.'
-    },
-
-    // 3. Core Concepts & Architecture
-    {
-      name: 'MVC Architecture',
-      category: 'concepts',
-      categoryLabel: 'Core Concepts',
-      level: 'Advanced',
-      proficiency: 92,
-      icon: '🏛️',
-      desc: 'Clear separation of concerns between Model (Data/Logic), View (UI), and Controller (Flow).'
-    },
-    {
-      name: 'RESTful APIs',
-      category: 'concepts',
-      categoryLabel: 'Core Concepts',
-      level: 'Advanced',
-      proficiency: 92,
-      icon: '🔗',
-      desc: 'Stateless HTTP methods (GET, POST, PUT, DELETE), standard status codes, and URI design.'
-    },
-    {
-      name: 'CRUD Operations',
-      category: 'concepts',
-      categoryLabel: 'Core Concepts',
-      level: 'Advanced',
-      proficiency: 95,
-      icon: '🔄',
-      desc: 'Create, Read, Update, Delete workflows across relational databases and frontend interfaces.'
-    },
-    {
-      name: 'OOP (Object-Oriented Programming)',
-      category: 'concepts',
-      categoryLabel: 'Core Concepts',
-      level: 'Advanced',
-      proficiency: 94,
-      icon: '🧩',
-      desc: 'Encapsulation, Inheritance, Polymorphism, Abstraction, and Clean Code principles.'
-    },
-
-    // 4. Databases & SQL
-    {
-      name: 'Microsoft SQL Server',
-      category: 'database',
-      categoryLabel: 'Databases',
-      level: 'Advanced',
-      proficiency: 90,
-      icon: '🗄️',
-      desc: 'T-SQL queries, table relationships, foreign keys, stored procedures, and data integrity.'
-    },
-    {
-      name: 'MySQL',
-      category: 'database',
-      categoryLabel: 'Databases',
-      level: 'Advanced',
-      proficiency: 88,
-      icon: '🐬',
-      desc: 'Relational schema design, normalization, query optimization, and structured database operations.'
-    },
-
-    // 5. Tools & Platforms
-    {
-      name: 'Visual Studio 2019 / 2022',
-      category: 'tools',
-      categoryLabel: 'Tools & Platforms',
-      level: 'Advanced',
-      proficiency: 94,
-      icon: '💻',
-      desc: 'Enterprise .NET development, step-by-step debugging, profiling, and NuGet package management.'
-    },
-    {
-      name: 'Git & GitHub',
-      category: 'tools',
-      categoryLabel: 'Tools & Platforms',
-      level: 'Advanced',
-      proficiency: 90,
-      icon: '🐙',
-      desc: 'Version control, commit history, repository branching, pull requests, and remote workflows.'
-    },
-    {
-      name: 'Postman',
-      category: 'tools',
-      categoryLabel: 'Tools & Platforms',
-      level: 'Advanced',
-      proficiency: 92,
-      icon: '🚀',
-      desc: 'API endpoint testing, request payloads, headers inspection, and automated API verification.'
-    }
-  ]
-
-  // Filter skills based on selected category
-  const filteredSkills = activeCategory === 'all'
-    ? skills
-    : skills.filter(s => s.category === activeCategory)
-
-  // Category counts and metadata
-  const categories: { id: SkillCategory; label: string; count: number }[] = [
-    { id: 'all', label: 'All Skills', count: skills.length },
-    { id: 'backend', label: 'Backend (.NET & C#)', count: skills.filter(s => s.category === 'backend').length },
-    { id: 'frontend', label: 'Frontend', count: skills.filter(s => s.category === 'frontend').length },
-    { id: 'concepts', label: 'Concepts & Architecture', count: skills.filter(s => s.category === 'concepts').length },
-    { id: 'database', label: 'SQL & Databases', count: skills.filter(s => s.category === 'database').length },
-    { id: 'tools', label: 'Tools & Platforms', count: skills.filter(s => s.category === 'tools').length },
-  ]
+  const categories = useMemo(
+    () =>
+      SKILL_CATEGORY_OPTIONS.map((option) => ({
+        ...option,
+        count:
+          option.id === 'all'
+            ? SKILLS.length
+            : SKILLS.filter((skill) => skill.category === option.id).length,
+      })),
+    []
+  )
 
   return (
     <section id="skills" className="section-wrapper skills-section">
-      {/* Section Header */}
-      <div className="section-header">
-        <div className="section-tag">
-          <span>03</span>
-          <span className="tag-line"></span>
-          <span>TECHNICAL SKILLS</span>
-        </div>
-        <h2 className="section-title">
-          Skills &amp; <span>Proficiencies</span>
-        </h2>
-        <p className="section-subtitle">
-          Direct technical capabilities based on hands-on project implementations and formal computer science training.
-        </p>
-      </div>
+      <SectionHeader
+        index="03"
+        tag="TECHNICAL SKILLS"
+        title={
+          <>
+            Skills &amp; <span>Proficiencies</span>
+          </>
+        }
+        subtitle="Direct technical capabilities based on hands-on project implementations and formal computer science training."
+      />
 
-      {/* Category Filter Tabs */}
-      <div className="skills-filter-tabs">
+      <div className="skills-filter-tabs" role="tablist" aria-label="Skill categories">
         {categories.map((cat) => (
           <button
             key={cat.id}
+            type="button"
+            role="tab"
+            aria-selected={activeCategory === cat.id}
             className={`filter-tab-btn ${activeCategory === cat.id ? 'active' : ''}`}
             onClick={() => setActiveCategory(cat.id)}
           >
@@ -247,17 +55,16 @@ function Skills() {
         ))}
       </div>
 
-      {/* Skills Matrix Cards Grid */}
       <div className="skills-matrix-grid">
-        {filteredSkills.map((skill, index) => (
-          <div key={index} className="skill-matrix-card">
-            {/* Card Header: Icon & Category Pill */}
+        {filteredSkills.map((skill) => (
+          <div key={skill.name} className="skill-matrix-card">
             <div className="skill-card-top">
-              <div className="skill-icon-bubble">{skill.icon}</div>
+              <div className="skill-icon-bubble" aria-hidden="true">
+                {skill.icon}
+              </div>
               <span className="skill-category-pill">{skill.categoryLabel}</span>
             </div>
 
-            {/* Skill Name & Summary */}
             <h3 className="skill-name">{skill.name}</h3>
             <p className="skill-description">{skill.desc}</p>
           </div>
