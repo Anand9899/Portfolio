@@ -6,7 +6,6 @@ export const CERTIFICATIONS: readonly CertificationItem[] = [
     issuer: 'MNJ Software Pvt. Ltd.',
     year: 'Sep 07 – Nov 25, 2026',
     icon: '💼',
-    badgeColor: '#2563eb',
     skillsCovered: [
       'ASP.NET Core 10',
       'React 19',
@@ -23,7 +22,6 @@ export const CERTIFICATIONS: readonly CertificationItem[] = [
     issuer: 'Sysslan IT Solutions',
     year: 'Sep 2026',
     icon: '🏢',
-    badgeColor: '#3b82f6',
     skillsCovered: [
       'Full Stack Development',
       'Frontend UI',
@@ -40,7 +38,6 @@ export const CERTIFICATIONS: readonly CertificationItem[] = [
     issuer: 'Apna College',
     year: '2024',
     icon: '💻',
-    badgeColor: '#f59e0b',
     skillsCovered: ['HTML5', 'CSS3', 'JavaScript ES6+', 'React', 'Node & Express', 'MongoDB'],
     description:
       'Comprehensive program covering frontend and backend engineering, modern JavaScript, component architectures, and responsive web design.',
@@ -50,7 +47,6 @@ export const CERTIFICATIONS: readonly CertificationItem[] = [
     issuer: 'Apna College',
     year: '2024',
     icon: '⚡',
-    badgeColor: '#6366f1',
     skillsCovered: ['Data Structures', 'Algorithms', 'Time & Space Complexity', 'Recursion', 'OOP'],
     description:
       'In-depth problem solving, algorithm design, arrays, linked lists, stacks, queues, trees, searching, sorting, and optimization.',
@@ -60,7 +56,6 @@ export const CERTIFICATIONS: readonly CertificationItem[] = [
     issuer: 'Ducat',
     year: '2025',
     icon: '☕',
-    badgeColor: '#ec4899',
     skillsCovered: ['Core Java', 'Advanced Java', 'JSP & Servlets', 'JDBC', 'Multi-threading', 'MVC'],
     description:
       'Advanced enterprise Java application development, database connectivity via JDBC, server-side web components, and MVC architecture.',
@@ -70,7 +65,6 @@ export const CERTIFICATIONS: readonly CertificationItem[] = [
     issuer: 'Skill Course',
     year: '2025',
     icon: '📊',
-    badgeColor: '#10b981',
     skillsCovered: [
       'Data Modeling',
       'DAX Queries',

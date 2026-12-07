@@ -5,7 +5,6 @@ export const EDUCATION_HISTORY: readonly EducationItem[] = [
     degree: 'Master of Computer Applications (MCA)',
     institution: 'Mangalayatan University, Aligarh',
     period: '2025 – Expected 2027',
-    status: 'Pursuing (Final Year)',
     details:
       'Specialization in .NET Full Stack Development, Enterprise Software Engineering, Distributed Architectures, and Database Systems.',
   },
@@ -13,7 +12,6 @@ export const EDUCATION_HISTORY: readonly EducationItem[] = [
     degree: 'Bachelor of Computer Applications (BCA)',
     institution: 'Maulana Mazharul Haque Arabic and Persian University, Patna (MMHAPU)',
     period: '2021 – 2025',
-    status: 'Graduated',
     details:
       'Core Computer Science foundation: Data Structures & Algorithms, Object-Oriented Programming with C# and Java, Web Technologies, and RDBMS.',
   },
@@ -21,7 +19,6 @@ export const EDUCATION_HISTORY: readonly EducationItem[] = [
     degree: 'Intermediate (10+2)',
     institution: 'Bihar Intermediate Education Council',
     period: '2021',
-    status: 'Completed',
     details:
       'Senior Secondary Education with core foundation in Science, Mathematics, and analytical problem-solving.',
   },
@@ -29,7 +26,6 @@ export const EDUCATION_HISTORY: readonly EducationItem[] = [
     degree: 'Matriculation (10th)',
     institution: 'Central Board of Secondary Education (CBSE)',
     period: '2019',
-    status: 'Completed',
     details:
       'Secondary School Education with high academic standing, foundational Sciences, Mathematics, and Computer Basics.',
   },

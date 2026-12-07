@@ -66,27 +66,6 @@
   transform: translateX(4px);
 }
 
-.channel-card.highlight-channel {
-  border-color: rgba(245, 158, 11, 0.35);
-  background: linear-gradient(135deg, rgba(245, 158, 11, 0.06) 0%, var(--card-bg) 100%);
-}
-
-.channel-card.highlight-whatsapp {
-  border-color: rgba(37, 211, 102, 0.4);
-  background: linear-gradient(135deg, rgba(37, 211, 102, 0.08) 0%, var(--card-bg) 100%);
-}
-
-.channel-card.highlight-whatsapp:hover {
-  border-color: #25D366;
-  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.15);
-}
-
-.whatsapp-icon-bg {
-  color: #25D366;
-  background: rgba(37, 211, 102, 0.12) !important;
-  border-color: rgba(37, 211, 102, 0.3) !important;
-}
-
 .whatsapp-live-dot {
   width: 7px;
   height: 7px;
@@ -100,19 +79,6 @@
 @keyframes pulse-dot {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.5; transform: scale(0.85); }
-}
-
-.whatsapp-action-btn {
-  background: rgba(37, 211, 102, 0.15) !important;
-  color: #25D366 !important;
-  border: 1px solid rgba(37, 211, 102, 0.35) !important;
-}
-
-.whatsapp-action-btn:hover {
-  background: #25D366 !important;
-  color: #ffffff !important;
-  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35) !important;
-  transform: translateY(-2px);
 }
 
 .whatsapp-footer-btn:hover {
@@ -265,12 +231,6 @@
 }
 
 .channel-action-btn:hover {
-  background: var(--accent-primary);
-  border-color: var(--accent-primary);
-  color: #000;
-}
-
-.channel-action-btn.download-btn {
   background: var(--accent-primary);
   border-color: var(--accent-primary);
   color: #000;

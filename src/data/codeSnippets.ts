@@ -2,7 +2,6 @@ import type { CodeSnippetItem, CodeTab, CodeTabOption } from '../types/portfolio
 
 export const CODE_SNIPPETS: Record<CodeTab, CodeSnippetItem> = {
   controller: {
-    title: 'ASP.NET Core 8 Web API Controller',
     filename: 'Controllers/ProductsController.cs',
     language: 'csharp',
     notes:
@@ -45,7 +44,6 @@ public class ProductsController : ControllerBase
 }`,
   },
   repository: {
-    title: 'Repository Pattern & EF Core Queries',
     filename: 'Repositories/ProductRepository.cs',
     language: 'csharp',
     notes:
@@ -84,7 +82,6 @@ public class ProductsController : ControllerBase
 }`,
   },
   dbcontext: {
-    title: 'EF Core DbContext & Fluent API',
     filename: 'Data/AppDbContext.cs',
     language: 'csharp',
     notes:
@@ -119,7 +116,6 @@ public class ProductsController : ControllerBase
 }`,
   },
   sql: {
-    title: 'SQL Server Stored Procedure & Schema',
     filename: 'Database/Scripts/GetRecruitmentAnalytics.sql',
     language: 'sql',
     notes:

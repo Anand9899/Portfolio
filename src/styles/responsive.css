@@ -86,31 +86,12 @@
     gap: 18px;
   }
 
-  .about-facts-grid,
   .strengths-grid {
     grid-template-columns: 1fr;
   }
 
   .footer-container {
     grid-template-columns: 1fr;
-  }
-
-  .github-stats-banner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 20px;
-    gap: 16px;
-  }
-
-  .github-banner-left {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-  }
-
-  .github-profile-link-btn {
-    width: 100%;
-    justify-content: center;
   }
 
   .project-showcase-card,

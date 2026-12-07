@@ -374,27 +374,6 @@
   transform: translateY(-3px);
 }
 
-.btn-ghost {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--card-bg);
-  color: var(--text-secondary);
-  border: 1px solid var(--card-border);
-  font-weight: 600;
-  font-size: 15px;
-  padding: 12px 20px;
-  border-radius: var(--radius-md);
-  cursor: pointer;
-  transition: all var(--transition-fast);
-}
-
-.btn-ghost:hover {
-  color: var(--accent-primary);
-  border-color: var(--accent-primary);
-  transform: translateY(-2px);
-}
-
 .hero-stats-row {
   display: flex;
   align-items: center;
@@ -519,8 +498,6 @@
 .c-method { color: #60a5fa; }
 .c-str { color: #fb923c; }
 .c-prop { color: #38bdf8; }
-.c-num { color: #a78bfa; }
-.c-bool { color: #f43f5e; font-weight: 600; }
 
 /* Light Mode Overrides for Code Terminal */
 .app.light .code-terminal {
@@ -554,8 +531,6 @@
 .app.light .c-method { color: #2563eb; }
 .app.light .c-str { color: #ea580c; }
 .app.light .c-prop { color: #0284c7; }
-.app.light .c-num { color: #7c3aed; }
-.app.light .c-bool { color: #e11d48; font-weight: 600; }
 
 .terminal-footer {
   background: var(--terminal-header);

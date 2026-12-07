@@ -17,7 +17,6 @@ export interface EducationItem {
   degree: string
   institution: string
   period: string
-  status: string
   details: string
 }
 
@@ -52,8 +51,6 @@ export interface SkillItem {
   name: string
   category: SkillGroup
   categoryLabel: string
-  level: string
-  proficiency: number
   icon: string
   desc: string
 }
@@ -63,7 +60,6 @@ export interface CertificationItem {
   issuer: string
   year: string
   icon: string
-  badgeColor: string
   skillsCovered: string[]
   description: string
 }
@@ -94,7 +90,6 @@ export interface ProjectFilterOption {
 export type CodeTab = 'controller' | 'repository' | 'dbcontext' | 'sql'
 
 export interface CodeSnippetItem {
-  title: string
   filename: string
   language: string
   code: string
