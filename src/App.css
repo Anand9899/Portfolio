@@ -1014,21 +1014,23 @@
 }
 
 .experience-container {
-  max-width: 1050px;
   width: 100%;
   margin: 0;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 28px;
+  align-items: stretch;
 }
 
 .experience-card {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: var(--radius-xl);
-  padding: 36px;
+  padding: 32px;
   backdrop-filter: blur(12px);
   position: relative;
+  display: flex;
+  flex-direction: column;
   transition: all var(--transition-normal);
   box-shadow: var(--shadow-md);
 }
@@ -1079,6 +1081,7 @@
 .exp-company-name {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   font-size: 14.5px;
   font-weight: 600;
@@ -1235,6 +1238,7 @@
 }
 
 .exp-certificate-banner {
+  margin-top: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2733,6 +2737,10 @@
     grid-template-columns: 1fr;
   }
 
+  .experience-container {
+    grid-template-columns: 1fr;
+  }
+
   .projects-grid {
     grid-template-columns: 1fr;
   }
@@ -2830,7 +2838,8 @@
     justify-content: center;
   }
 
-  .project-showcase-card {
+  .project-showcase-card,
+  .experience-card {
     padding: 22px;
   }
 
